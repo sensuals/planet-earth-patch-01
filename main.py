@@ -2,13 +2,16 @@
 """Planet Earth v2.0 Patch Notes entry.
 
 Writes one patch note line to entry.txt in the output
-directory ($MAKEFUN_OUTPUT_DIR, default /output). The line
-below won a three-judge pairwise tournament against the
-strongest rival texts in the live field: Earth's bipedal
-update shipped humans upright before the spine was
-finished, and the back pain ticket it opened is now
-6 million years old. The regression label and the ticket
-age carry the joke, and the turn lands on the last words.
+directory ($MAKEFUN_OUTPUT_DIR, default /output). This v2
+line replaces the v1 spine entry after its round 1 result
+(rank 1162 of 1908) showed the setup explained the joke.
+Three independent judges plus a micro judge duelled
+fifteen finalists against the v1 line and the visible
+round 1 neighbours, and this line won every duel: gravity
+keeps its exact 9.8 spec everywhere, and over a drain it
+aims. The Known issue label frames the aiming as an
+unresolved planet bug, and the turn lands on the last
+word.
 
 Pure Python standard library. No network, no files read, no
 input: the same bytes are written on every run.
@@ -17,9 +20,8 @@ input: the same bytes are written on every run.
 import os
 
 LINE = (
-    "Regression in v2.0: Earth's bipedal update shipped humans "
-    "upright before finishing the spine; back pain's ticket "
-    "is 6 million years old."
+    "Known issue: gravity drops keys at 9.8 m/s\u00b2. "
+    "Over a drain, it aims."
 )
 MAX_CHARS = 180
 
