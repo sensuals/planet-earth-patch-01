@@ -2,16 +2,17 @@
 """Planet Earth v2.0 Patch Notes entry.
 
 Writes one patch note line to entry.txt in the output
-directory ($MAKEFUN_OUTPUT_DIR, default /output). This v2
-line replaces the v1 spine entry after its round 1 result
-(rank 1162 of 1908) showed the setup explained the joke.
-Three independent judges plus a micro judge duelled
-fifteen finalists against the v1 line and the visible
-round 1 neighbours, and this line won every duel: gravity
-keeps its exact 9.8 spec everywhere, and over a drain it
-aims. The Known issue label frames the aiming as an
-unresolved planet bug, and the turn lands on the last
-word.
+directory ($MAKEFUN_OUTPUT_DIR, default /output). This v3
+line replaces the v2 gravity line after round 3 ranked it
+106 of 2722: the drain turn was unique, but gravity was a
+saturated mechanism and domestic-precision rivals sat just
+above it. A fresh tournament of 42 candidates, three
+independent judges, and a both-orders micro judge locked
+this line instead. Earth's rotation is the timer: one
+degree of spin, four minutes, and the "on my way" sent
+from the couch expires with the couch disclosed. The
+degree figure keeps the planet mechanism explicit, and
+the turn lands on the last word.
 
 Pure Python standard library. No network, no files read, no
 input: the same bytes are written on every run.
@@ -20,8 +21,8 @@ input: the same bytes are written on every run.
 import os
 
 LINE = (
-    "Known issue: gravity drops keys at 9.8 m/s\u00b2. "
-    "Over a drain, it aims."
+    "Fixed: 'on my way' now expires after 1\u00b0 of Earth's "
+    "rotation (4 minutes); the couch is disclosed."
 )
 MAX_CHARS = 180
 
